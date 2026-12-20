@@ -3,7 +3,7 @@
 
 package:
   name: r-r2dii.match
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1a83dc74be7402b39e86d510616c48bfd327bb297d88837fd5a1ec7dc0330b4b
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
